@@ -1,0 +1,24 @@
+* {
+    margin: 0px;
+    border: 0px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #dcdcdc;    
+}
+
+p {
+    text-align: justify;
+}
+
+b {
+    color: #4682B4;
+    /*steelblue*/
+}
+
+i {
+    color: #0000FF;
+}
+
