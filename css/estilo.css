@@ -12,8 +12,9 @@
      */
 }
 
-h1,h2 {
-    color:#808080;
+h1,
+h2 {
+    color: #808080;
 }
 
 p {
@@ -30,3 +31,15 @@ i {
     /*blue*/
 }
 
+#logo {
+    background-color: #808080;
+    text-align: center;
+    /* Centralização in-line */
+}
+
+
+.rodape {
+    font-size: 20px;
+    text-align: center;
+    background-color: #808080;
+}
