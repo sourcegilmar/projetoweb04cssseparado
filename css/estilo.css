@@ -43,3 +43,21 @@ i {
     text-align: center;
     background-color: #808080;
 }
+
+#nome {
+    font-size: 25px;
+    color: #0000FF;
+}
+
+button {
+    border: 5px;
+    border-style: groove;
+    background-color: #4a4444;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;    
+}
+
+.centralizar {
+    text-align: center;
+}
